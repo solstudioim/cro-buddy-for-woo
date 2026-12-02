@@ -1,0 +1,7 @@
+/* Content inherits the active theme's block typography, colors and layout styles. */
+.crobuddy-checkout-content { overflow-wrap: anywhere; }
+.crobuddy-checkout-content img { max-width: 100%; height: auto; }
+.crobuddy-checkout-content .aligncenter { margin-inline: auto; }
+.crobuddy-checkout-content .alignleft { float: left; margin-inline-end: 1em; }
+.crobuddy-checkout-content .alignright { float: right; margin-inline-start: 1em; }
+.crobuddy-checkout-content::after { content: ""; display: table; clear: both; }

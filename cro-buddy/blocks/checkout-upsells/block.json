@@ -1,0 +1,13 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "crobuddy/checkout-upsells",
+	"title": "Checkout add-ons",
+	"category": "woocommerce",
+	"parent": ["woocommerce/checkout-fields-block"],
+	"supports": {"inserter": false, "html": false, "multiple": false},
+	"textdomain": "cro-buddy",
+	"viewScript": "crobuddy-checkout-extras",
+	"style": "crobuddy-checkout-extras",
+	"render": "file:./render.php"
+}

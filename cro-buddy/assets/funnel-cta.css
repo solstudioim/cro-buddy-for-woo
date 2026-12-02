@@ -1,0 +1,6 @@
+.crobuddy-funnel-cta [hidden] {
+	display: none !important;
+}
+.crobuddy-funnel-cta [role="status"]:empty {
+	margin: 0;
+}

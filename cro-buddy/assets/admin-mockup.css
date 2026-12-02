@@ -1,0 +1,552 @@
+/* Approved CRO Buddy layout, scoped to this workspace. */
+.crobuddy-mockup { --ink:#221c36;--text:#3c3552;--muted:#645e76;--light:#827991;--line:#e7e1ef;--paper:#fff;--bg:#f7f6fa;--purple:#5632a6;--accent:#6c47c1;--lav:#eee7fc;--dark:#211637;--mint:#dcefe5;--green:#246447;--amber:#7b4b14;--amber-bg:#faedd9;--r:18px }
+.crobuddy-mockup * { box-sizing:border-box }
+.crobuddy-mockup { margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif }
+.crobuddy-mockup button,
+.crobuddy-mockup input,
+.crobuddy-mockup select { font:inherit }
+.crobuddy-mockup button,
+.crobuddy-mockup a,
+.crobuddy-mockup input,
+.crobuddy-mockup select,
+.crobuddy-mockup summary { outline-offset:4px }
+.crobuddy-mockup button:focus-visible,
+.crobuddy-mockup a:focus-visible,
+.crobuddy-mockup summary:focus-visible { outline:3px solid #8961dd }
+.crobuddy-mockup button { color:inherit;cursor:pointer }
+.crobuddy-mockup button:disabled { opacity:.57;cursor:default }
+.crobuddy-mockup a { color:var(--purple) }
+.crobuddy-mockup p,
+.crobuddy-mockup h1,
+.crobuddy-mockup h2,
+.crobuddy-mockup h3,
+.crobuddy-mockup h4 { margin:0 }
+.crobuddy-mockup h1,
+.crobuddy-mockup h2,
+.crobuddy-mockup h3 { letter-spacing:-.04em;line-height:1.11 }
+.crobuddy-mockup h1 { font-size:clamp(32px,4.1vw,49px);font-weight:740 }
+.crobuddy-mockup h2 { font-size:25px }
+.crobuddy-mockup h3 { font-size:19px }
+.crobuddy-mockup small { font-size:12px }
+.crobuddy-mockup .muted { color:var(--muted) }
+.crobuddy-mockup .strong { font-weight:690 }
+.crobuddy-mockup .icon { display:inline-grid;place-items:center;flex:none;width:22px;height:22px;vertical-align:middle;font-weight:700 }
+.crobuddy-mockup .icon svg { height:19px;width:19px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round }
+.crobuddy-mockup .skip { position:absolute;top:-100px;left:15px;z-index:100;padding:10px;background:white }
+.crobuddy-mockup .skip:focus { top:10px }
+.crobuddy-mockup { min-height:100vh;display:grid;grid-template-columns:224px minmax(0,1fr) }
+.crobuddy-mockup .sidebar { color:var(--ink);background:var(--lav);border-inline-end:1px solid #e1d5ee;display:flex;flex-direction:column;gap:27px;position:sticky;top:0;height:100vh;padding:28px 16px 19px;z-index:2 }
+.crobuddy-mockup .brand { display:flex;align-items:center;gap:10px;margin:0 7px;color:var(--ink);text-decoration:none;font-size:21px;font-weight:750;letter-spacing:-.07em }
+.crobuddy-mockup .brand-mark { display:grid;place-items:center;height:33px;width:33px;border-radius:10px;background:#d7c5fa;color:#332057 }
+.crobuddy-mockup .brand-mark .icon svg { height:21px;width:21px }
+.crobuddy-mockup .store { display:flex;align-items:center;gap:10px;margin:0 4px;padding:10px 9px;background:#f9f5ff;border:1px solid #d8c9ef;border-radius:11px }
+.crobuddy-mockup .store-avatar { width:31px;height:31px;display:grid;place-items:center;border-radius:7px;background:#e1ead4;color:#354123;font:700 16px Georgia,serif }
+.crobuddy-mockup .store strong,
+.crobuddy-mockup .store small { display:block }
+.crobuddy-mockup .store small { color:#64527d;font-size:11px }
+.crobuddy-mockup .side-nav { display:grid;gap:5px }
+.crobuddy-mockup .nav-btn { display:flex;align-items:center;gap:10px;border:0;background:transparent;color:inherit;padding:10px 11px;border-radius:8px;text-align:left;font-weight:610;white-space:nowrap }
+.crobuddy-mockup .nav-btn:hover { background:#5632a6 }
+.crobuddy-mockup .nav-btn[aria-current=page] { background:#352151 }
+.crobuddy-mockup .side-bottom { display:grid;gap:5px;margin-top:auto }
+.crobuddy-mockup .side-rule { border-top:1px solid #493a5c;margin:8px 0 }
+.crobuddy-mockup .demo { font-size:11px;color:#d1c2e6;display:flex;align-items:center;gap:8px;padding:4px 9px }
+.crobuddy-mockup .demo i { width:7px;height:7px;border-radius:50%;background:#baa0ee }
+.crobuddy-mockup .workspace { min-width:0 }
+.crobuddy-mockup .topbar { min-height:65px;background:white;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 clamp(20px,4.2vw,62px);gap:12px }
+.crobuddy-mockup .crumb { display:flex;align-items:center;gap:8px;color:var(--muted);min-width:0 }
+.crobuddy-mockup .crumb strong { color:var(--ink) }
+.crobuddy-mockup .top-actions { display:flex;align-items:center;gap:12px;white-space:nowrap }
+.crobuddy-mockup .freshness { display:flex;align-items:center;gap:7px;font-size:12px;color:var(--muted) }
+.crobuddy-mockup .live-dot { width:7px;height:7px;background:#51a176;border-radius:100% }
+.crobuddy-mockup .layout { width:min(1370px,100%);margin:0 auto;padding:30px clamp(20px,4.2vw,62px) 38px }
+.crobuddy-mockup .title-row { display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:23px }
+.crobuddy-mockup .title-row p { margin-top:7px;color:var(--muted) }
+.crobuddy-mockup .eyebrow { font-size:10px;font-weight:780;letter-spacing:.13em;text-transform:uppercase }
+.crobuddy-mockup .btn { border:1px solid transparent;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:9px 14px;border-radius:9px;min-height:39px;font-weight:660;text-decoration:none;transition:background .15s,border-color .15s,transform .15s }
+.crobuddy-mockup .btn:hover { transform:translateY(-1px) }
+.crobuddy-mockup .btn.primary { background:var(--purple);color:white }
+.crobuddy-mockup .btn.primary:hover { background:#472787 }
+.crobuddy-mockup .btn.secondary { border-color:var(--line);background:white }
+.crobuddy-mockup .btn.secondary:hover { border-color:#c7b5e4;background:#f9f6fe }
+.crobuddy-mockup .btn.ghost { background:transparent;color:var(--purple);padding-inline:5px }
+.crobuddy-mockup .btn.ghost:hover { color:#322154 }
+.crobuddy-mockup .btn.light { background:#e6d8ff;color:#321952 }
+.crobuddy-mockup .btn.light:hover { background:#f0e7ff }
+.crobuddy-mockup .btn.small { font-size:12px;min-height:33px;padding:6px 9px }
+.crobuddy-mockup .chip { font-size:11px;font-weight:700;display:inline-flex;align-items:center;gap:5px;white-space:nowrap;border-radius:999px;padding:4px 9px;background:var(--lav);color:#513487 }
+.crobuddy-mockup .chip.green { background:#e4f3e9;color:var(--green) }
+.crobuddy-mockup .chip.amber { background:var(--amber-bg);color:var(--amber) }
+.crobuddy-mockup .chip.gray { background:#efedf2;color:#615970 }
+.crobuddy-mockup .chip.dark { background:#503572;color:#f3e8ff }
+.crobuddy-mockup .journey { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:21px;border:1px solid var(--line);border-radius:13px;background:white;overflow:hidden }
+.crobuddy-mockup .journey a { display:flex;align-items:center;text-align:left;gap:11px;background:transparent;border:0;padding:12px 13px;min-width:0 }
+.crobuddy-mockup .journey a+button { border-left:1px solid var(--line) }
+.crobuddy-mockup .journey a[aria-pressed=true] { background:#efe8fc }
+.crobuddy-mockup .journey a:hover { background:#f5efff }
+.crobuddy-mockup .stage-mark { width:35px;height:35px;border-radius:9px;display:grid;place-items:center;background:#f1edf8;color:#624999;flex:none }
+.crobuddy-mockup .stage-mark.cart { background:#e4efea;color:#326550 }
+.crobuddy-mockup .stage-mark.checkout { background:#faeee1;color:#885c30 }
+.crobuddy-mockup .journey strong,
+.crobuddy-mockup .journey small { display:block }
+.crobuddy-mockup .journey small { color:var(--muted);font-size:11px }
+.crobuddy-mockup .journey .tail { margin-left:auto;color:#766894 }
+.crobuddy-mockup .hero { display:grid;grid-template-columns:minmax(0,.93fr) minmax(0,1.07fr);border-radius:22px;overflow:hidden;min-height:345px;background:#352151;border:1px solid #e1d5ee }
+.crobuddy-mockup .hero-copy { color:white;padding:clamp(26px,3.5vw,50px) clamp(22px,3.8vw,51px);display:flex;align-items:flex-start;flex-direction:column;justify-content:center;gap:15px;background:linear-gradient(145deg,#352151,#27193c) }
+.crobuddy-mockup .hero-copy h2 { font-size:clamp(28px,3.4vw,45px);max-width:13em;letter-spacing:-.065em }
+.crobuddy-mockup .hero-copy p { color:#e4d8f2;max-width:35em;font-size:14px }
+.crobuddy-mockup .hero-foot { display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding-top:4px }
+.crobuddy-mockup .hero-foot .ghost { color:#eadcfe }
+.crobuddy-mockup .hero-proof { display:flex;gap:8px;align-items:center;color:#e4d7f4;font-size:11px }
+.crobuddy-mockup .hero-art { background:radial-gradient(ellipse at 75% 15%,#e4d7ff 0,transparent 60%),#c7b5e6;display:flex;align-items:center;justify-content:center;padding:28px;position:relative;isolation:isolate }
+.crobuddy-mockup .hero-art::before,
+.crobuddy-mockup .hero-art::after { content:"";border:1px solid #f8f0ff80;border-radius:50%;position:absolute;width:350px;height:350px;z-index:-1;right:-98px;top:-88px }
+.crobuddy-mockup .hero-art::after { width:430px;height:430px;right:-138px;top:-128px }
+.crobuddy-mockup .shop-mini { background:#fffdfa;border-radius:12px;box-shadow:0 21px 46px #48306c36;width:min(100%,485px);overflow:hidden;color:#272217 }
+.crobuddy-mockup .browser-strip { height:28px;display:flex;gap:5px;align-items:center;padding:0 10px;border-bottom:1px solid #ebe3ef;background:#fdfaff;color:#5e4d70;font-size:10px }
+.crobuddy-mockup .browser-strip i { background:#d4c6db;border-radius:50%;height:5px;width:5px }
+.crobuddy-mockup .browser-strip span { margin-left:5px }
+.crobuddy-mockup .shop-brand { display:flex;align-items:center;justify-content:space-between;padding:10px 13px;border-bottom:1px solid #ece7dc }
+.crobuddy-mockup .shop-brand b { font:700 17px Georgia,serif;letter-spacing:-.065em }
+.crobuddy-mockup .shop-body { padding:12px;display:grid;grid-template-columns:1fr 1fr;gap:13px;align-items:center }
+.crobuddy-mockup .shop-body img { display:block;width:100%;aspect-ratio:1 / 1;object-fit:cover;border-radius:7px;background:#ded1e6 }
+.crobuddy-mockup .shop-content { min-width:0;display:grid;gap:7px;align-content:center }
+.crobuddy-mockup .shop-content h3 { font:700 clamp(15px,1.5vw,25px)/1.02 Georgia,serif;letter-spacing:-.055em }
+.crobuddy-mockup .shop-content small { font-size:10px }
+.crobuddy-mockup .shop-buy { display:block;background:#30283c;color:white;border-radius:4px;text-align:center;padding:6px 5px;font-size:10px;font-weight:700 }
+.crobuddy-mockup .shop-callout { font-size:10px;line-height:1.35;background:#ebf1db;border:1px solid #b1be95;color:#334123;border-radius:5px;padding:7px;display:flex;gap:5px;align-items:start }
+.crobuddy-mockup .shop-callout i { font-style:normal }
+.crobuddy-mockup .shop-callout strong { display:block }
+.crobuddy-mockup .art-label { position:absolute;bottom:15px;right:17px;color:#4f386c;font-size:10px;font-weight:700 }
+.crobuddy-mockup .dashboard-grid { display:grid;grid-template-columns:minmax(0,1.42fr) minmax(245px,.8fr);gap:18px;margin-top:23px }
+.crobuddy-mockup .section-head { display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 11px }
+.crobuddy-mockup .card { border:1px solid var(--line);border-radius:var(--r);background:white;padding:18px;min-width:0 }
+.crobuddy-mockup .card h3+p,
+.crobuddy-mockup .card h2+p { margin-top:6px }
+.crobuddy-mockup .list-card { padding:0;overflow:hidden }
+.crobuddy-mockup .task-row { display:flex;width:100%;align-items:center;gap:11px;text-align:left;padding:13px 15px;background:white;border:0 }
+.crobuddy-mockup .task-row+.task-row { border-top:1px solid var(--line) }
+.crobuddy-mockup .task-row:hover { background:#fcfaff }
+.crobuddy-mockup .task-row .rowcopy { flex:1;min-width:0 }
+.crobuddy-mockup .rowcopy strong,
+.crobuddy-mockup .rowcopy small { display:block }
+.crobuddy-mockup .rowcopy small { color:var(--muted);font-size:11px;margin-top:2px }
+.crobuddy-mockup .amount { font-variant-numeric:tabular-nums;font-weight:740 }
+.crobuddy-mockup .side-evidence { background:#f0ebf8 }
+.crobuddy-mockup .side-evidence h3 { margin-bottom:6px }
+.crobuddy-mockup .side-evidence .amount { font-size:33px;line-height:1.1;letter-spacing:-.06em }
+.crobuddy-mockup .side-evidence p { font-size:12px;margin-top:7px;color:var(--muted) }
+.crobuddy-mockup .product-meta { font-size:11px;color:var(--muted) }
+
+/* Use the full native admin content column. WordPress owns its menu and toolbar. */
+body.toplevel_page_cro-buddy #wpcontent {
+	padding-inline-start: 0;
+}
+.crobuddy-admin-workspace.crobuddy-mockup {
+	--crobuddy-toolbar-height: 32px;
+	max-width: none;
+	min-height: calc(100vh - var(--crobuddy-toolbar-height));
+	margin: 0;
+	background: #faf9fc;
+}
+.crobuddy-mockup .sidebar {
+	top: var(--crobuddy-toolbar-height);
+	height: calc(100vh - var(--crobuddy-toolbar-height));
+	overflow-y: auto;
+}
+@media (max-width: 782px) {
+	.crobuddy-admin-workspace.crobuddy-mockup { --crobuddy-toolbar-height: 46px; }
+}
+.crobuddy-mockup .brand,
+.crobuddy-mockup .nav-btn { color: inherit; text-decoration: none; box-shadow: none; }
+.crobuddy-mockup .brand { color: var(--ink); }
+.crobuddy-mockup .nav-btn:hover,
+.crobuddy-mockup .nav-btn[aria-current="page"] { color: white; }
+.crobuddy-mockup .title-row h1,
+.crobuddy-mockup .hero-copy h2 { padding: 0; margin: 0; font-weight: 740; }
+.crobuddy-mockup .hero-copy h2 { color: white; }
+.crobuddy-mockup .journey a,
+.crobuddy-mockup .task-row { color: var(--ink); text-decoration: none; }
+.crobuddy-mockup .btn.light { color: #321952; }
+.crobuddy-mockup .hero .btn.ghost { color: #eadcfe; }
+.crobuddy-mockup .hero-art { overflow: hidden; }
+.crobuddy-mockup .hero-proof .icon { width: 17px; height: 17px; }
+.crobuddy-mockup .footnote { margin-top: 22px; font-size: 11px; color: var(--muted); }
+.crobuddy-mockup .direct-settings { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 18px; }
+.crobuddy-mockup .direct-settings [aria-current="page"] { background: var(--lav); }
+.crobuddy-mockup .detail-panel { margin-top: 22px; }
+@media (max-width: 1280px) {
+	.crobuddy-mockup { grid-template-columns: 188px minmax(0, 1fr); }
+	.crobuddy-mockup .layout, .crobuddy-mockup .topbar { padding-inline: 24px; }
+	.crobuddy-mockup .hero-copy { padding: 29px; }
+	.crobuddy-mockup .hero-art { padding: 23px; }
+}
+@media (max-width: 1000px) {
+	.crobuddy-mockup { display: block; }
+	.crobuddy-mockup .sidebar { position: static; height: auto; min-height: 0; overflow-y: visible; padding: 11px 15px 8px; gap: 8px; }
+	.crobuddy-mockup .store { display: none; }
+	.crobuddy-mockup .side-bottom { margin-top: 0; }
+	.crobuddy-mockup .side-nav { display: flex; gap: 3px; overflow: auto; }
+	.crobuddy-mockup .nav-btn { padding: 7px 8px; }
+}
+@media (max-width: 782px) {
+	.crobuddy-mockup .hero, .crobuddy-mockup .dashboard-grid { grid-template-columns: 1fr; }
+	.crobuddy-mockup .title-row { align-items: flex-start; flex-wrap: wrap; }
+	.crobuddy-mockup .journey a { flex-wrap: wrap; padding: 9px; }
+	.crobuddy-mockup .journey .tail { display: none; }
+}
+.crobuddy-mockup .journey a[aria-current="true"] { background: #efe8fc; }
+.crobuddy-mockup .dashboard-shop-body { padding: 13px 13px 42px; }
+.crobuddy-mockup .dashboard-shop-body h3 { margin: 0 0 8px; font: 700 24px/1.12 Georgia, serif; letter-spacing: -.04em; }
+.crobuddy-mockup .dashboard-shop-body p { margin-bottom: 12px; }
+.crobuddy-mockup .dashboard-mini-row { display: flex; justify-content: space-between; padding: 9px 0; border-bottom: 1px solid #ece7dc; font-size: 12px; }
+.crobuddy-mockup .dashboard-shop-body .shop-callout { margin-top: 8px; }
+.crobuddy-mockup .dashboard-empty { padding: 16px; color: var(--muted); }
+
+.crobuddy-mockup .hero-art > .shop-mini { width: 100%; }
+.crobuddy-mockup .dashboard-grid .card { max-width: none; margin: 0; }
+.crobuddy-mockup .title-row .btn.secondary { color: var(--ink); }
+.crobuddy-mockup .journey a + a { border-left: 1px solid var(--line); }
+
+.crobuddy-mockup .sidebar { gap: 14px; }
+.crobuddy-mockup .store strong { overflow-wrap: anywhere; }
+#crobuddy-workspace-search {
+	width: 100%;
+	min-width: 0;
+	padding: 6px 9px;
+	border: 1px solid #cab8e2;
+	border-radius: 8px;
+	background: #fff;
+	color: var(--ink);
+}
+#crobuddy-workspace-search::placeholder { color: #64527d; }
+.crobuddy-mockup .crobuddy-nav-group h2 {
+	margin: 10px 8px 5px;
+	color: #64527d;
+	font-size: 11px;
+	letter-spacing: .04em;
+}
+.crobuddy-mockup .side-nav .nav-btn { padding: 6px 9px; font-size: 12px; white-space: normal; }
+.crobuddy-mockup .side-nav [hidden] { display: none; }
+@media (max-width: 1000px) {
+	.crobuddy-mockup .side-nav { display: block; max-height: 190px; }
+	.crobuddy-mockup .crobuddy-nav-group { display: flex; flex-wrap: wrap; }
+	.crobuddy-mockup .crobuddy-nav-group h2 { flex-basis: 100%; }
+}
+
+/* Shared workspace surfaces and evidence rows. */
+.crobuddy-mockup .layout {
+	--workspace-card-padding: clamp(16px, 2vw, 24px);
+	--workspace-content-gap: 16px;
+	--workspace-card-radius: 14px;
+	font-size: 14px;
+	line-height: 1.55;
+}
+.crobuddy-mockup .layout > .crobuddy-section-title,
+.crobuddy-mockup .layout > .title-row h1 {
+	color: var(--ink);
+	font-size: clamp(27px, 2.6vw, 36px);
+	font-weight: 700;
+	letter-spacing: -.035em;
+	line-height: 1.2;
+}
+.crobuddy-mockup .layout > .crobuddy-section-title { margin-block-end: 20px; }
+.crobuddy-mockup .csi-workspace {
+	--csi-ink: var(--ink);
+	--csi-muted: var(--muted);
+	--csi-line: var(--line);
+	--csi-accent: var(--purple);
+	max-width: none;
+	padding: 0;
+}
+.crobuddy-mockup .layout :is(.crobuddy-settings-card, .csi-panel, .crobuddy-improve-hero) {
+	box-sizing: border-box;
+	min-width: 0;
+	padding: var(--workspace-card-padding);
+	border: 1px solid var(--line);
+	border-radius: var(--workspace-card-radius);
+	margin-block-end: var(--workspace-content-gap);
+}
+.crobuddy-mockup .layout :is(.crobuddy-settings-card, .csi-panel, .crobuddy-improve-hero) :is(h2, h3) {
+	font-size: 17px;
+	line-height: 1.3;
+	font-weight: 650;
+}
+.crobuddy-mockup .layout :is(.crobuddy-settings-card, .csi-panel, .crobuddy-improve-hero) > :first-child {
+	margin-block-start: 0;
+}
+.crobuddy-mockup .layout :is(.crobuddy-settings-card, .csi-panel, .crobuddy-improve-hero) > :last-child {
+	margin-block-end: 0;
+}
+.crobuddy-mockup .layout :is(.crobuddy-settings-card, .csi-panel, .crobuddy-improve-hero) p {
+	font-size: 14px;
+	line-height: 1.55;
+}
+.crobuddy-mockup .layout :is(p.description, .csi-help) {
+	color: var(--muted);
+}
+.crobuddy-mockup .layout .crobuddy-settings-card > :is(h2, h3) + :is(p, .direct-settings, .form-table) {
+	margin-block-start: 12px;
+}
+.crobuddy-mockup .crobuddy-settings-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 12px;
+	margin-block: var(--workspace-content-gap) 0;
+	padding-block-start: var(--workspace-content-gap);
+	border-block-start: 1px solid var(--line);
+}
+.crobuddy-mockup .crobuddy-settings-actions .crobuddy-save-status { margin: 0; color: var(--muted); }
+.crobuddy-mockup .crobuddy-settings-actions .crobuddy-save-status:empty { display: none; }
+.crobuddy-mockup .crobuddy-setup-guide {
+	margin: 0 0 var(--workspace-content-gap);
+	padding: 12px 16px;
+	background: var(--bg);
+	border: 1px solid var(--line);
+	border-radius: 9px;
+}
+.crobuddy-mockup .crobuddy-setup-guide > div + div { margin-block-start: 10px; }
+.crobuddy-mockup .crobuddy-setup-guide dt { color: var(--ink); font-weight: 650; }
+.crobuddy-mockup .crobuddy-setup-guide dd { margin: 0; color: var(--text); }
+.crobuddy-mockup .crobuddy-status-pill {
+	display: inline-block;
+	margin-inline-end: 5px;
+	padding: 2px 7px;
+	border-radius: 6px;
+	background: var(--bg);
+	color: var(--text);
+	font-size: 12px;
+	font-weight: 650;
+}
+.crobuddy-mockup .crobuddy-status-pill[data-state="running"] { background: var(--mint); color: var(--green); }
+.crobuddy-mockup .crobuddy-status-pill[data-state="paused"] { background: var(--amber-bg); color: var(--amber); }
+.crobuddy-mockup .layout .widefat :is(th, td) {
+	padding: 10px 12px;
+	font-size: 13px;
+	line-height: 1.45;
+}
+.crobuddy-mockup [data-section="checks"] {
+	max-width: 1120px;
+}
+.crobuddy-mockup .crobuddy-check-list {
+	list-style: none;
+	padding: 0;
+	margin-block: 12px 0;
+}
+.crobuddy-mockup .crobuddy-check-list li {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 6px 16px;
+	padding-block: 10px;
+	margin: 0;
+	border-block-start: 1px solid var(--line);
+}
+.crobuddy-mockup .crobuddy-check-status {
+	display: inline-flex;
+	align-items: center;
+	gap: 5px;
+	padding: 3px 8px;
+	border-radius: 6px;
+	font-size: 12px;
+	font-weight: 600;
+}
+.crobuddy-mockup .crobuddy-check-status.is-passed { color: #23573f; background: #e4f1e8; }
+.crobuddy-mockup .crobuddy-check-status.needs-review { color: #724511; background: #faf0dd; }
+.crobuddy-mockup .crobuddy-check-status .icon { width: 14px; height: 14px; }
+.crobuddy-mockup .nav-btn.is-opening {
+	outline: 2px solid var(--accent);
+	outline-offset: -2px;
+	cursor: progress;
+}
+
+/* Shared panel rhythm and responsive form controls inside the workspace. */
+.crobuddy-mockup .crobuddy-panel-header,
+.crobuddy-mockup .crobuddy-panel-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 10px var(--workspace-content-gap);
+}
+.crobuddy-mockup .crobuddy-panel-header { justify-content: space-between; }
+.crobuddy-mockup .crobuddy-panel-header h2,
+.crobuddy-mockup .crobuddy-panel-header p,
+.crobuddy-mockup .crobuddy-panel-actions p { margin: 0; }
+.crobuddy-mockup .crobuddy-panel-header p { margin-block-start: 5px; color: var(--muted); }
+.crobuddy-mockup .layout :is(.csi-filters, .csi-card, .csi-journey) {
+	border-color: var(--line);
+	border-radius: var(--workspace-card-radius);
+}
+.crobuddy-mockup .layout :is(.csi-filters, .csi-card) { padding: var(--workspace-card-padding); }
+.crobuddy-mockup .layout .form-table td :is(select, input:not([type="checkbox"], [type="radio"]), textarea) { max-inline-size: 100%; }
+.crobuddy-mockup .layout .form-table td .button { white-space: normal; }
+.crobuddy-mockup .layout .form-table .select2-container { max-inline-size: 100%; }
+@media (max-width: 782px) {
+	.crobuddy-mockup .layout .form-table { table-layout: fixed; inline-size: 100%; }
+	.crobuddy-mockup .layout .form-table td { overflow-wrap: anywhere; }
+}
+
+.crobuddy-mockup .crobuddy-funnel-list {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+	gap: 10px;
+	margin: 16px 0 0;
+}
+.crobuddy-mockup .crobuddy-funnel-list > li { margin: 0; min-width: 0; }
+.crobuddy-mockup .crobuddy-funnel-list:not(:has(> li)),
+.crobuddy-mockup .crobuddy-funnel-list:has(> li) + .crobuddy-funnel-empty { display: none; }
+.crobuddy-mockup .crobuddy-funnel-empty { color: var(--muted); }
+.crobuddy-mockup .crobuddy-funnel-record {
+	display: grid;
+	gap: 4px;
+	width: 100%;
+	height: 100%;
+	padding: 11px 14px;
+	text-align: start;
+	white-space: normal;
+	overflow-wrap: anywhere;
+	line-height: 1.4;
+	color: var(--ink);
+	background: var(--paper);
+	border: 1px solid var(--line);
+	border-radius: 9px;
+}
+.crobuddy-mockup .crobuddy-funnel-record span { color: var(--muted); font-size: 12px; }
+.crobuddy-mockup .crobuddy-funnel-record:is(:hover, [aria-pressed="true"]) { background: var(--lav); border-color: var(--accent); }
+.crobuddy-mockup .crobuddy-funnel-fields {
+	display: grid;
+	gap: 15px;
+	margin-block: 20px;
+}
+.crobuddy-mockup .crobuddy-funnel-field { display: grid; gap: 6px; min-width: 0; font-weight: 600; }
+.crobuddy-mockup .crobuddy-funnel-field :is(input, select) {
+	width: 100%;
+	min-height: 38px;
+	margin: 0;
+	font-weight: 400;
+}
+.crobuddy-mockup .crobuddy-funnel-options { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 12px; }
+.crobuddy-mockup .crobuddy-funnel-picker [data-selection] {
+	margin: 7px 0 0;
+	color: var(--muted);
+	overflow-wrap: anywhere;
+}
+.crobuddy-mockup .crobuddy-funnel-picker { position: relative; min-width: 0; }
+.crobuddy-mockup .crobuddy-funnel-picker [data-results] {
+	position: absolute;
+	z-index: 2;
+	inset-inline: 0;
+	inset-block-start: calc(100% + 5px);
+	max-block-size: min(260px, 45vh);
+	overflow: auto;
+	overscroll-behavior: contain;
+	padding: 4px;
+	background: var(--paper);
+	border: 1px solid var(--line);
+	border-radius: 9px;
+	box-shadow: 0 8px 22px rgba(34, 28, 54, .14);
+}
+.crobuddy-mockup .crobuddy-funnel-picker [data-results] ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+.crobuddy-mockup .crobuddy-funnel-picker [data-results] li { margin: 0; }
+.crobuddy-mockup .crobuddy-funnel-picker [data-results] li + li { border-block-start: 1px solid var(--line); }
+.crobuddy-mockup .crobuddy-funnel-search-result {
+	display: block;
+	width: 100%;
+	min-height: 40px;
+	padding: 8px 10px;
+	border: 0;
+	border-radius: 4px;
+	background: transparent;
+	text-align: start;
+	overflow-wrap: anywhere;
+}
+.crobuddy-mockup .crobuddy-funnel-search-result:is(:hover, :focus-visible) { background: var(--bg); }
+.crobuddy-mockup .crobuddy-funnel-search-result:focus-visible { outline: 2px solid #5a5970; outline-offset: -2px; }
+.crobuddy-mockup .crobuddy-funnel-picker .crobuddy-funnel-search-message {
+	margin: 0;
+	padding: 8px 10px;
+	color: var(--muted);
+}
+.crobuddy-mockup .crobuddy-funnel-builder [data-funnel-feedback]:empty { position: absolute; }
+.crobuddy-mockup .crobuddy-funnel-builder [data-funnel-generated]:empty,
+.crobuddy-mockup .crobuddy-funnel-picker :is([data-selection], [data-results]):empty { display: none; }
+.crobuddy-mockup .crobuddy-funnel-builder .crobuddy-panel-actions {
+	border-block-start: 1px solid var(--line);
+	padding-block-start: 15px;
+}
+.crobuddy-mockup .crobuddy-funnel-builder [data-funnel-generated]:not(:empty) {
+	margin-block-start: 16px;
+	padding: 12px;
+	border-radius: 8px;
+	background: var(--lav);
+}
+.crobuddy-mockup .crobuddy-funnel-studio ol { padding-inline: 25px 0; }
+.crobuddy-mockup .crobuddy-funnel-studio ol li { overflow-wrap: anywhere; }
+@media (max-width: 782px) {
+	.crobuddy-mockup .crobuddy-funnel-field :is(input, select),
+	.crobuddy-mockup .crobuddy-panel-actions .button { min-height: 44px; }
+}
+
+.crobuddy-mockup :is(input:not([type]), input:is([type="text"], [type="search"], [type="number"], [type="email"], [type="url"], [type="password"]), select, textarea):focus {
+	border-color: #626477;
+	box-shadow: 0 0 0 1px #626477;
+	outline: 2px solid transparent;
+	outline-offset: 0;
+}
+@media (forced-colors: active) {
+	.crobuddy-mockup :is(input, select, textarea):focus-visible { outline-color: Highlight; }
+}
+.crobuddy-mockup .crobuddy-funnel-builder [hidden] { display: none !important; }
+.crobuddy-mockup .crobuddy-funnel-progress {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 16px 0;
+	padding: 0;
+	list-style: none;
+}
+.crobuddy-mockup .crobuddy-funnel-progress li {
+	margin: 0;
+	padding: 6px 10px;
+	border: 1px solid var(--line);
+	border-radius: 8px;
+	color: var(--muted);
+}
+.crobuddy-mockup .crobuddy-funnel-progress [aria-current="step"] {
+	background: var(--lav);
+	color: var(--ink);
+	font-weight: 650;
+}
+.crobuddy-mockup .crobuddy-funnel-fields > :is(h3, p) { margin: 0; }
+.crobuddy-mockup .crobuddy-funnel-cta-sample {
+	padding: 14px;
+	border: 1px solid var(--line);
+	border-radius: 9px;
+	background: var(--bg);
+}
+.crobuddy-mockup [data-funnel-cta-label] { white-space: normal; cursor: default; }
+.crobuddy-mockup .crobuddy-funnel-cta-sample p { margin: 7px 0 0; overflow-wrap: anywhere; }
+.crobuddy-mockup .crobuddy-funnel-product-row {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: 10px;
+}
+@media (min-width: 782px) {
+	.crobuddy-mockup .crobuddy-funnel-product-row:has(> label) {
+		grid-template-columns: minmax(0, 1fr) minmax(126px, .45fr);
+		align-items: start;
+	}
+}
+
+.crobuddy-mockup .crobuddy-funnel-record .crobuddy-funnel-edit-label { color: var(--purple); font-weight: 650; }
+
+.crobuddy-mockup .crobuddy-campaign-results { overflow-x: auto; }
+.crobuddy-mockup .crobuddy-campaign-results table { min-inline-size: 580px; }
+.crobuddy-mockup [data-crobuddy-inline-funnel] { margin-block: 0; }
+.crobuddy-mockup [data-crobuddy-inline-funnel][hidden] { display: none; }
