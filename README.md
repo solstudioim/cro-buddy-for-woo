@@ -14,6 +14,4 @@ For local development, place the cro-buddy directory in wp-content/plugins on a 
 
 CRO Buddy Shop is a planned free child theme for [Purple](https://wordpress.org/themes/purple/). See the [Theme Directory submission roadmap](docs/cro-buddy-shop-roadmap.md).
 
-The [legacy ConvertSell branch](https://github.com/solstudioim/cro-buddy-for-woo/tree/main) retains the original child theme and Toolkit history.
-
 Licensed under GPL v2 or later.
